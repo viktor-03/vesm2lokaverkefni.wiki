@@ -1,4 +1,5 @@
 dagbók 
+
 23.4.2020
 ég birjaði að reyna að tengja in á tinkercad
 
