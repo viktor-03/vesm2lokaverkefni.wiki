@@ -1,9 +1,11 @@
 dagbók 
 
 23.4.2020
+
 ég birjaði að reyna að tengja in á tinkercad
 
 28.4.2020
+
 ég náði að tengja mest við bílin en gerði ekkert í fjarsteringunni
 
 5.5.2020
