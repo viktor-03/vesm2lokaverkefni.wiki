@@ -9,4 +9,4 @@ dagbók
 5.5.2020
 í dag tengdi ég allt og birjaði á smá kóða 
 
-myndirnar eru í skjalinu sem að heitir vesm myndir sem að er hjá code
+myndirnar eru í skjalinu sem að heitir [vesm myndir] sem að er hjá code
