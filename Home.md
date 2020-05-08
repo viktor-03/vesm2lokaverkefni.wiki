@@ -10,3 +10,7 @@ dagbók
 í dag tengdi ég allt og birjaði á smá kóða 
 
 myndirnar eru í skjalinu sem að heitir [vesm myndir] sem að er hjá code
+
+https://www.tinkercad.com/things/fMqJ1AADBMK-smashing-juttuli-fyyran
+
+í þessum link er verkefnið og kóðinn er þar líka 
